@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bangladesh Manpower Service — চাকরির তথ্য, নিয়োগ বিজ্ঞপ্তি এবং জনবল ব্যবস্থাপনা সংক্রান্ত তথ্য।">
+<title>Bangladesh Manpower Service</title>
+<style>
+:root{--navy:#102b50;--blue:#1769aa;--sky:#eaf4fc;--ink:#1d2939;--muted:#667085;--line:#e5eaf0;--white:#fff;--green:#16845b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);line-height:1.15}
+.logo{width:43px;height:43px;border-radius:12px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:900;font-size:18px}
+.brand small{display:block;font-size:10px;letter-spacing:1.3px;color:var(--muted);margin-top:5px}
+nav{display:flex;gap:22px;font-size:14px;color:#344054}nav a:hover{color:var(--blue)}
+.menu{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 12px}
+.hero{background:linear-gradient(115deg,#102b50 0%,#1769aa 72%,#2586bd 100%);color:#fff;padding:76px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:44px;align-items:center}
+.kicker{font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#c7e5ff;font-weight:700}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.2;margin:13px 0 18px;letter-spacing:-1px}
+.hero p{font-size:17px;color:#e3f1fc;max-width:650px;margin:0 0 27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid transparent}
+.btn.light{background:#fff;color:var(--navy)}.btn.outline{border-color:#a9d5f5;color:#fff}
+.hero-panel{background:#fff;color:var(--ink);padding:25px;border-radius:16px;box-shadow:0 18px 45px #061a3333}
+.hero-panel h3{margin:0 0 7px;color:var(--navy);font-size:20px}.hero-panel p{font-size:14px;color:var(--muted);margin:0 0 16px}
+.stat{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.stat b{color:var(--blue);font-size:19px;min-width:30px}
+section{padding:66px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 34px}
+.eyebrow{color:var(--blue);font-weight:800;font-size:12px;letter-spacing:1.3px}
+h2{font-size:clamp(26px,3vw,36px);color:var(--navy);line-height:1.25;margin:8px 0 10px}
+.section-head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:13px;padding:22px;background:#fff}
+.card .symbol{width:42px;height:42px;border-radius:10px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:19px}
+.card h3{margin:14px 0 6px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.jobs{background:#f7f9fc}
+.notice{border:1px dashed #b8c8d9;border-radius:13px;padding:26px;text-align:center;background:#fff;max-width:800px;margin:auto}
+.notice strong{display:block;color:var(--navy);font-size:18px;margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+.step{padding:20px;border-left:3px solid var(--blue);background:#f7f9fc;border-radius:0 10px 10px 0}
+.step b{color:var(--navy);display:block;margin-bottom:5px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about-box{background:var(--sky);border-radius:16px;padding:28px;color:var(--navy)}
+.about-box ul{padding-left:20px;margin-bottom:0}
+.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .section-head p{color:#d4e2f0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:#fff;color:var(--ink);padding:24px;border-radius:13px}
+.contact-card h3{color:var(--navy);margin-top:0}
+.contact-row{padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+form{display:grid;gap:12px}label{font-size:13px;font-weight:700;color:#344054}input,textarea,select{width:100%;padding:12px;border:1px solid #d0d5dd;border-radius:8px;font:inherit;font-size:14px}textarea{min-height:95px;resize:vertical}button.submit{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:13px;font:inherit;font-weight:800;cursor:pointer}
+footer{background:#0b203b;color:#d5e0ec;padding:24px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.disclaimer{font-size:12px;color:#98a2b3;margin-top:18px}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:12px}.nav.open nav{display:flex}.menu{display:block}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:54px 0}.hero-panel{max-width:500px}.cards,.steps{grid-template-columns:1fr}.section{padding:50px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+ <a class="brand" href="#home"><span class="logo">BM</span><span>BANGLADESH MANPOWER SERVICE<small>RECRUITMENT • MANPOWER • CAREER</small></span></a>
+ <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="মেনু">☰</button>
+ <nav><a href="#home">হোম</a><a href="#about">আমাদের সম্পর্কে</a><a href="#services">সেবাসমূহ</a><a href="#jobs">নিয়োগ বিজ্ঞপ্তি</a><a href="#contact">যোগাযোগ</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><div class="kicker">আপনার কর্মসংস্থান ও জনবল সহযোগী</div><h1>সঠিক সুযোগ, <br>সঠিক মানুষের সঙ্গে।</h1>
+ <p>চাকরিপ্রার্থী ও নিয়োগদাতা প্রতিষ্ঠানের মধ্যে যোগাযোগ সহজ করতে Bangladesh Manpower Service-এর উদ্যোগ। দেশীয় ও আন্তর্জাতিক কর্মসংস্থানের তথ্য এবং জনবল-সংক্রান্ত সেবা সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন।</p>
+ <div class="actions"><a class="btn light" href="#jobs">নিয়োগ বিজ্ঞপ্তি দেখুন</a><a class="btn outline" href="#contact">যোগাযোগ করুন</a></div></div>
+ <div class="hero-panel"><h3>আপনার প্রয়োজন—আমাদের অগ্রাধিকার</h3><p>চাকরি খুঁজছেন, নাকি প্রতিষ্ঠানের জন্য জনবল প্রয়োজন?</p>
+ <div class="stat"><b>01</b><span>চাকরির তথ্য ও আবেদন সংক্রান্ত যোগাযোগ</span></div>
+ <div class="stat"><b>02</b><span>প্রতিষ্ঠানের জনবল চাহিদা গ্রহণ</span></div>
+ <div class="stat"><b>03</b><span>ম্যানপাওয়ার ও নিয়োগ-সংক্রান্ত সহযোগিতা</span></div></div>
+</div></section>
+<section id="about"><div class="wrap about-grid"><div><div class="eyebrow">ABOUT US</div><h2>আমাদের সম্পর্কে</h2><p>Bangladesh Manpower Service একটি পরিকল্পিত জনবল ও কর্মসংস্থান সেবা উদ্যোগ। চাকরিপ্রার্থী এবং বিভিন্ন প্রতিষ্ঠানের মধ্যে তথ্য ও যোগাযোগের সেতুবন্ধন গড়ে তোলাই আমাদের লক্ষ্য।</p><p class="muted">বর্তমানে উদ্যোগটি প্রি-লঞ্চ পর্যায়ে রয়েছে। প্রয়োজনীয় নিবন্ধন, অনুমোদন ও কার্যক্রম প্রস্তুতি সম্পন্ন হওয়ার পর পূর্ণাঙ্গ সেবা চালুর পরিকল্পনা রয়েছে।</p></div>
+ <div class="about-box"><h3>আমাদের লক্ষ্য</h3><ul><li>চাকরির সুযোগ সম্পর্কে তথ্য সহজভাবে তুলে ধরা</li><li>নিয়োগদাতা প্রতিষ্ঠানের জনবল চাহিদা গ্রহণ</li><li>স্বচ্ছ ও দায়িত্বশীল যোগাযোগ বজায় রাখা</li><li>দেশীয় ও আন্তর্জাতিক কর্মসংস্থান বিষয়ে তথ্য দেওয়া</li></ul></div></div></section>
+<section id="services" style="background:#f7f9fc"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR SERVICES</div><h2>আমাদের পরিকল্পিত সেবাসমূহ</h2><p>কার্যক্রম চালুর প্রস্তুতি ও অনুমোদন সাপেক্ষে সেবাগুলো দেওয়া হবে।</p></div>
+ <div class="cards"><article class="card"><div class="symbol">⌕</div><h3>চাকরির তথ্য</h3><p>বিভিন্ন খাতের চাকরির বিজ্ঞপ্তি ও আবেদন-সংক্রান্ত তথ্য।</p></article>
+ <article class="card"><div class="symbol">▣</div><h3>রিক্রুটমেন্ট সাপোর্ট</h3><p>নিয়োগদাতা প্রতিষ্ঠানের কর্মী চাহিদা গ্রহণ ও নিয়োগ-সংক্রান্ত সহযোগিতা।</p></article>
+ <article class="card"><div class="symbol">⇄</div><h3>ম্যানপাওয়ার সলিউশন</h3><p>প্রতিষ্ঠানের প্রয়োজন অনুযায়ী জনবল ব্যবস্থাপনা সেবা—অনুমোদন ও চুক্তি সাপেক্ষে।</p></article></div></div></section>
+<section class="jobs" id="jobs"><div class="wrap"><div class="section-head"><div class="eyebrow">LATEST OPPORTUNITIES</div><h2>নিয়োগ বিজ্ঞপ্তি</h2><p>নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশিত হলে এখানে যুক্ত করা হবে।</p></div>
+ <div class="notice"><strong>এই মুহূর্তে ওয়েবসাইটে কোনো সক্রিয় নিয়োগ বিজ্ঞপ্তি প্রকাশ করা হয়নি।</strong><span class="muted">নিয়োগের তথ্য জানতে সরাসরি যোগাযোগ করুন। কোনো চাকরির জন্য অর্থ লেনদেনের আগে বিজ্ঞপ্তি ও নিয়োগদাতা প্রতিষ্ঠান নিজ দায়িত্বে যাচাই করুন।</span></div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">HOW IT WORKS</div><h2>কীভাবে যোগাযোগ করবেন</h2></div><div class="steps">
+ <div class="step"><b>১. আপনার প্রয়োজন জানান</b><span class="muted">চাকরি খুঁজছেন নাকি কর্মী নিয়োগ দিতে চান—তা জানান।</span></div>
+ <div class="step"><b>২. তথ্য যাচাই করুন</b><span class="muted">পদ, বেতন, কর্মস্থল ও শর্তাবলি সরাসরি নিশ্চিত করুন।</span></div>
+ <div class="step"><b>৩. পরবর্তী পদক্ষেপ নিন</b><span class="muted">প্রাসঙ্গিক তথ্য ও প্রক্রিয়া বুঝে সিদ্ধান্ত নিন।</span></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#9ed4ff">CONTACT US</div><h2>আমাদের সঙ্গে যোগাযোগ করুন</h2><p>চাকরি বা জনবল-সংক্রান্ত তথ্যের জন্য যোগাযোগ করতে পারেন।</p></div>
+ <div class="contact-grid"><div class="contact-card"><h3>যোগাযোগের তথ্য</h3><div class="contact-row"><b>প্রতিষ্ঠান:</b> Bangladesh Manpower Service</div><div class="contact-row"><b>ফোন / WhatsApp:</b> <a href="tel:+8801738053786">01738-053786</a></div><div class="contact-row"><b>কার্যক্রম:</b> প্রি-লঞ্চ পর্যায়</div><p class="disclaimer">নতুন অফিস ঠিকানা, ইমেইল ও অনুমোদন-সংক্রান্ত তথ্য নিশ্চিত হলে এখানে হালনাগাদ করা হবে।</p><a class="btn" style="background:#16845b;color:#fff;margin-top:10px" href="https://wa.me/8801738053786?text=আসসালামু%20আলাইকুম%2C%20Bangladesh%20Manpower%20Service-এর%20সঙ্গে%20যোগাযোগ%20করতে%20চাই।">WhatsApp-এ যোগাযোগ</a></div>
+ <div class="contact-card"><h3>যোগাযোগের বার্তা পাঠান</h3><form id="contactForm"><div><label for="name">আপনার নাম</label><input id="name" required placeholder="নাম লিখুন"></div><div><label for="phone">মোবাইল নম্বর</label><input id="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div><div><label for="type">আপনি কী বিষয়ে যোগাযোগ করছেন?</label><select id="type"><option>চাকরির তথ্য</option><option>প্রতিষ্ঠানের জনবল প্রয়োজন</option><option>অন্যান্য</option></select></div><div><label for="message">বার্তা</label><textarea id="message" placeholder="আপনার বার্তা লিখুন"></textarea></div><button class="submit" type="submit">WhatsApp-এ বার্তা পাঠান</button></form><p class="disclaimer">ফর্মটি WhatsApp-এ বার্তার খসড়া খুলবে; কোনো তথ্য এই ওয়েবসাইটে সংরক্ষণ করা হয় না।</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Bangladesh Manpower Service. সর্বস্বত্ব সংরক্ষিত।</span><span>তথ্য যাচাই করে সিদ্ধান্ত নিন।</span></div></footer>
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),t=document.getElementById('type').value,m=document.getElementById('message').value.trim();const msg=`আসসালামু আলাইকুম। Bangladesh Manpower Service-এ যোগাযোগের তথ্য:%0Aনাম: ${encodeURIComponent(n)}%0Aমোবাইল: ${encodeURIComponent(p)}%0Aবিষয়: ${encodeURIComponent(t)}%0Aবার্তা: ${encodeURIComponent(m)}`;window.open('https://wa.me/8801738053786?text='+msg,'_blank')});
+</script>
+</body></html>
